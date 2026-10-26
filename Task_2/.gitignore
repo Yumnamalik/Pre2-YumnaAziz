@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+browser_profile_100k/
+.env
+*.log
