@@ -18,9 +18,3 @@ has its own README with the method, the results, and how to run it.
   each source's own RSS feeds and sitemaps only. Code, guides, data,
   and the progress report are inside the Task_2 folder.
 
-## Notes
-
-- The database itself is never uploaded to GitHub. The CSV files in
-  each task folder are the portable copy of the data.
-- A task marked Work in Progress is still being extended; its folder
-  README states the current progress and what remains.
