@@ -1,0 +1,10 @@
+{
+  "library": "TPOT",
+  "accuracy": 0.797,
+  "rows": 5000,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "features": 500,
+  "seconds": 857.8,
+  "best_model": "Pipeline(steps=[('passthrough', Passthrough()),\n                ('selectpercentile',\n                 SelectPercentile(percentile=64.0949890237099)),\n                ('featureunion-1',\n                 FeatureUnion(transformer_list=[('featureunion',\n                                                 FeatureUnion(transformer_list=[('powertransformer',\n                                                                                 PowerTransformer())])),\n                                                ('passthrough',\n                                                 Passthrough())])),\n                ('featureunion-2',\n                 FeatureUnion(transformer_list=[('skiptransformer',\n                                                 SkipTransformer()),\n                                                ('passthrough',\n                                                 Passthrough())])),\n                ('decisiontreeclassifier',\n                 DecisionTreeClassifier(criterion=np.str_('gini'), max_depth=2,\n                                        max_features='sqrt', min_samples_leaf=4,\n                                        min_samples_split=10,\n                                        random_state=42))])"
+}

@@ -1,0 +1,10 @@
+{
+  "library": "PyCaret",
+  "accuracy": 0.7903,
+  "rows": 100085,
+  "train_rows": 80068,
+  "test_rows": 20017,
+  "features": 500,
+  "seconds": 4286.2,
+  "best_model": "LGBMClassifier"
+}

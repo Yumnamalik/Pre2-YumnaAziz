@@ -1,0 +1,10 @@
+{
+  "library": "H2O AutoML",
+  "accuracy": 0.816,
+  "rows": 5000,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "features": 500,
+  "seconds": 602.7,
+  "best_model": "StackedEnsemble_AllModels_1_AutoML_1_20261108_221515"
+}

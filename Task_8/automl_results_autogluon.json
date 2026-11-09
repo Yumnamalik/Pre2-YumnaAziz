@@ -1,0 +1,10 @@
+{
+  "library": "AutoGluon",
+  "accuracy": 0.815,
+  "rows": 5000,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "features": 500,
+  "seconds": 179.6,
+  "best_model": "LightGBMXT"
+}

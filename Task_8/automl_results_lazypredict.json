@@ -1,0 +1,10 @@
+{
+  "library": "lazypredict",
+  "accuracy": 0.82,
+  "rows": 5000,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "features": 500,
+  "seconds": 186.6,
+  "best_model": "SVC"
+}
