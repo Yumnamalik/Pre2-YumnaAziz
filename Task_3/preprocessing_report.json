@@ -1,0 +1,14 @@
+{
+  "total_read": 101000,
+  "rejected_total": 913,
+  "rejected_by_reason": {
+    "empty_content": 913
+  },
+  "clean_total": 100087,
+  "short_content": 2385,
+  "missing_author": 17417,
+  "missing_time_raw": 19221,
+  "unparseable_time": 99,
+  "missing_time_total": 19320,
+  "duplicate_title_rows": 4
+}
