@@ -1,0 +1,49 @@
+{
+  "total_loaded": 107731,
+  "dropped_short_content": 1214,
+  "dropped_non_english": 15197,
+  "rows_after_filters": 91320,
+  "selected_rows": 52000,
+  "target_rows": 52000,
+  "sampling": {
+    "method": "stratified random sample, seed 42",
+    "caps_per_category": {
+      "energy": null,
+      "Market/Stock": null,
+      "health": null,
+      "Technology": 11000,
+      "politics": null
+    },
+    "min_content_chars": 200,
+    "language_filter": "English only (langdetect, seed 0)",
+    "category_used_for": "balancing the sample only, not as a label"
+  },
+  "sampled_per_category": {
+    "politics": 12148,
+    "Technology": 11000,
+    "health": 10557,
+    "energy": 10059,
+    "Market/Stock": 8236
+  },
+  "available_per_category_after_filters": {
+    "politics": 45555,
+    "Technology": 16913,
+    "health": 10557,
+    "energy": 10059,
+    "Market/Stock": 8236
+  },
+  "missing_author": 8096,
+  "missing_published_time": 10095,
+  "top_sources": {
+    "insideclimatenews.org": 4988,
+    "bbc.com": 2573,
+    "techcrunch.com": 2549,
+    "www.carbonbrief.org": 2359,
+    "gizmodo.com": 1371,
+    "engadget.com": 1369,
+    "nature.com": 1288,
+    "fortune.com": 1215,
+    "webmd.com": 1150,
+    "npr.org": 1104
+  }
+}

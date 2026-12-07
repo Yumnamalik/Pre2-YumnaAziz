@@ -1,0 +1,24 @@
+{
+  "method": "sentence-transformers all-MiniLM-L6-v2 embeddings (384-dim) on title + summary, then plain sklearn PCA",
+  "model": "all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "input_rows": 50551,
+  "pca_fitted_components": 100,
+  "pca_kept_components": 50,
+  "variance_kept": {
+    "10_dims": 0.201,
+    "25_dims": 0.342,
+    "50_dims": 0.497,
+    "100_dims": 0.701
+  },
+  "feature_matrix_shape": [
+    50551,
+    50
+  ],
+  "rows_with_empty_text": 0,
+  "output_files": [
+    "embeddings.npz",
+    "features.npz",
+    "features_summary.json"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "records_received": 52000,
+  "removed_empty_title_or_content": 0,
+  "removed_short_content": 0,
+  "duplicates_removed_content": 1449,
+  "duplicates_removed_url": 0,
+  "removed_invalid_url": 0,
+  "records_with_missing_author": 7498,
+  "records_with_missing_time": 9320,
+  "valid_records_remaining": 50551,
+  "cleaning_operations": [
+    "dropped empty title/content rows",
+    "cleaned HTML tags, scripts and extra whitespace (title_clean, content_clean)",
+    "dropped cleaned content under 200 characters",
+    "dropped exact duplicate content (keep first)",
+    "dropped duplicate URLs (keep first)",
+    "dropped invalid URLs",
+    "standardized published_time to ISO format",
+    "flagged missing author/time (kept, not filled)"
+  ]
+}
