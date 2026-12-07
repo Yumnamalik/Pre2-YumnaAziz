@@ -1,0 +1,570 @@
+{
+  "method": "K-Means (centroid) K search 8..12 + DBSCAN (density) comparison on a 5,000-row sample",
+  "input_rows": 50551,
+  "feature_dims": 50,
+  "k_search": [
+    {
+      "k": 8,
+      "silhouette": 0.0657,
+      "davies_bouldin": 3.2835,
+      "smallest_cluster": 3379,
+      "largest_cluster": 8313,
+      "cluster_sizes": [
+        6639,
+        7391,
+        8313,
+        7097,
+        7023,
+        3721,
+        6988,
+        3379
+      ]
+    },
+    {
+      "k": 9,
+      "silhouette": 0.0652,
+      "davies_bouldin": 3.2148,
+      "smallest_cluster": 3356,
+      "largest_cluster": 8272,
+      "cluster_sizes": [
+        3453,
+        6563,
+        3622,
+        8272,
+        6964,
+        6932,
+        4957,
+        6432,
+        3356
+      ]
+    },
+    {
+      "k": 10,
+      "silhouette": 0.0665,
+      "davies_bouldin": 3.1171,
+      "smallest_cluster": 3239,
+      "largest_cluster": 8155,
+      "cluster_sizes": [
+        3320,
+        5816,
+        6253,
+        4585,
+        3396,
+        8155,
+        6177,
+        3239,
+        4659,
+        4951
+      ]
+    },
+    {
+      "k": 11,
+      "silhouette": 0.0593,
+      "davies_bouldin": 3.2091,
+      "smallest_cluster": 3190,
+      "largest_cluster": 6468,
+      "cluster_sizes": [
+        6468,
+        3190,
+        3964,
+        5337,
+        3352,
+        5756,
+        4923,
+        4535,
+        5907,
+        3374,
+        3745
+      ]
+    },
+    {
+      "k": 12,
+      "silhouette": 0.0603,
+      "davies_bouldin": 3.2023,
+      "smallest_cluster": 1644,
+      "largest_cluster": 6372,
+      "cluster_sizes": [
+        3900,
+        3402,
+        4668,
+        6372,
+        3152,
+        5513,
+        4971,
+        3181,
+        3522,
+        1644,
+        4806,
+        5420
+      ]
+    }
+  ],
+  "chosen_k": 10,
+  "chosen_silhouette": 0.0665,
+  "chosen_davies_bouldin": 3.1171,
+  "cluster_sizes": [
+    3320,
+    5816,
+    6253,
+    4585,
+    3396,
+    8155,
+    6177,
+    3239,
+    4659,
+    4951
+  ],
+  "dbscan_comparison": [
+    {
+      "eps": 0.56,
+      "min_samples": 5,
+      "clusters_found": 36,
+      "noise_rows": 2583,
+      "noise_pct": 51.7
+    },
+    {
+      "eps": 0.605,
+      "min_samples": 5,
+      "clusters_found": 10,
+      "noise_rows": 1052,
+      "noise_pct": 21.0
+    },
+    {
+      "eps": 0.643,
+      "min_samples": 5,
+      "clusters_found": 1,
+      "noise_rows": 269,
+      "noise_pct": 5.4
+    }
+  ],
+  "dbscan_note": "DBSCAN is a comparison only; final labels are K-Means, because DBSCAN noise points would still need a label.",
+  "top_words_per_cluster": {
+    "cluster_0": [
+      "russia",
+      "eu",
+      "ukraine",
+      "european",
+      "moscow",
+      "russian",
+      "foreign",
+      "moscow times",
+      "relations",
+      "war"
+    ],
+    "cluster_1": [
+      "bbc",
+      "bbc audio",
+      "audio",
+      "music",
+      "film",
+      "series",
+      "new",
+      "life",
+      "book",
+      "star"
+    ],
+    "cluster_2": [
+      "health",
+      "articles nature",
+      "nature portfolio",
+      "nature",
+      "articles",
+      "portfolio",
+      "disease",
+      "body",
+      "blood",
+      "people"
+    ],
+    "cluster_3": [
+      "nagpur",
+      "live nagpur",
+      "live",
+      "police",
+      "india",
+      "killed",
+      "minister",
+      "peru",
+      "people",
+      "express"
+    ],
+    "cluster_4": [
+      "ai",
+      "techcrunch",
+      "data",
+      "company",
+      "tech",
+      "technology",
+      "models",
+      "ceo",
+      "companies",
+      "intelligence"
+    ],
+    "cluster_5": [
+      "climate",
+      "climate news",
+      "inside climate",
+      "inside",
+      "news",
+      "carbon",
+      "climate change",
+      "change",
+      "energy",
+      "carbon brief"
+    ],
+    "cluster_6": [
+      "billion",
+      "year",
+      "million",
+      "market",
+      "price",
+      "fortune",
+      "prices",
+      "financial",
+      "percent",
+      "rate"
+    ],
+    "cluster_7": [
+      "game",
+      "win",
+      "sunday",
+      "season",
+      "league",
+      "games",
+      "points",
+      "football",
+      "team",
+      "saturday"
+    ],
+    "cluster_8": [
+      "free",
+      "download",
+      "gizmodo",
+      "windows",
+      "app",
+      "android",
+      "ios",
+      "engadget",
+      "game",
+      "users"
+    ],
+    "cluster_9": [
+      "court",
+      "president",
+      "texas",
+      "says",
+      "trump",
+      "law",
+      "state",
+      "case",
+      "police",
+      "california"
+    ]
+  },
+  "output_files": [
+    "Cluster_Data\\cluster_data.csv",
+    "Cluster_Data\\summary.json"
+  ],
+  "labels": [
+    {
+      "cluster": 0,
+      "label": "Russia-Ukraine Conflict",
+      "about": "Tensions and attacks between Russia and Ukraine, including drone strikes, energy infrastructure, and international responses.",
+      "n_articles": 3320,
+      "sample_ids": [
+        79099,
+        58870,
+        27491,
+        57462,
+        38482,
+        48633,
+        57451,
+        20963,
+        77642,
+        57639
+      ],
+      "top_words": [
+        "russia",
+        "eu",
+        "ukraine",
+        "european",
+        "moscow",
+        "russian",
+        "foreign",
+        "moscow times",
+        "relations",
+        "war"
+      ]
+    },
+    {
+      "cluster": 1,
+      "label": "Entertainment Media",
+      "about": "A mix of audio shows, books, music releases, and celebrity news.",
+      "n_articles": 5816,
+      "sample_ids": [
+        7026,
+        9520,
+        4405,
+        24006,
+        901,
+        2060,
+        28695,
+        54848,
+        49308,
+        39881
+      ],
+      "top_words": [
+        "bbc",
+        "bbc audio",
+        "audio",
+        "music",
+        "film",
+        "series",
+        "new",
+        "life",
+        "book",
+        "star"
+      ]
+    },
+    {
+      "cluster": 2,
+      "label": "Health & Disease Research",
+      "about": "Research on diseases, health impacts, and biological studies.",
+      "n_articles": 6253,
+      "sample_ids": [
+        45054,
+        59878,
+        60317,
+        60759,
+        59012,
+        7060,
+        26192,
+        19162,
+        91524,
+        18970
+      ],
+      "top_words": [
+        "health",
+        "articles nature",
+        "nature portfolio",
+        "nature",
+        "articles",
+        "portfolio",
+        "disease",
+        "body",
+        "blood",
+        "people"
+      ]
+    },
+    {
+      "cluster": 3,
+      "label": "Mixed News",
+      "about": "Manual label -- A mixed cluster: Nagpur and other local news plus general articles.",
+      "n_articles": 4585,
+      "sample_ids": [
+        99119,
+        24033,
+        50609,
+        88009,
+        7104,
+        89023,
+        96858,
+        20878,
+        61878,
+        98659
+      ],
+      "top_words": [
+        "nagpur",
+        "live nagpur",
+        "live",
+        "police",
+        "india",
+        "killed",
+        "minister",
+        "peru",
+        "people",
+        "express"
+      ]
+    },
+    {
+      "cluster": 4,
+      "label": "AI Business Impact",
+      "about": "How AI is reshaping business tools, infrastructure, and data centers.",
+      "n_articles": 3396,
+      "sample_ids": [
+        14452,
+        12107,
+        23757,
+        38484,
+        12231,
+        36100,
+        14689,
+        22953,
+        25537,
+        38842
+      ],
+      "top_words": [
+        "ai",
+        "techcrunch",
+        "data",
+        "company",
+        "tech",
+        "technology",
+        "models",
+        "ceo",
+        "companies",
+        "intelligence"
+      ]
+    },
+    {
+      "cluster": 5,
+      "label": "Climate & Energy News",
+      "about": "Updates on climate change, carbon emissions, and renewable energy developments.",
+      "n_articles": 8155,
+      "sample_ids": [
+        902299,
+        900702,
+        900988,
+        905694,
+        20134,
+        905229,
+        903967,
+        905214,
+        907139,
+        902841
+      ],
+      "top_words": [
+        "climate",
+        "climate news",
+        "inside climate",
+        "inside",
+        "news",
+        "carbon",
+        "climate change",
+        "change",
+        "energy",
+        "carbon brief"
+      ]
+    },
+    {
+      "cluster": 6,
+      "label": "Financial Markets Trends",
+      "about": "Coverage of funding rounds, market valuations, interest rates, and economic indicators.",
+      "n_articles": 6177,
+      "sample_ids": [
+        14860,
+        28062,
+        71212,
+        19220,
+        88455,
+        27847,
+        75634,
+        1927,
+        38518,
+        48001
+      ],
+      "top_words": [
+        "billion",
+        "year",
+        "million",
+        "market",
+        "price",
+        "fortune",
+        "prices",
+        "financial",
+        "percent",
+        "rate"
+      ]
+    },
+    {
+      "cluster": 7,
+      "label": "Sports News",
+      "about": "Manual label -- Sports coverage: NFL, golf, tennis, games, seasons and results.",
+      "n_articles": 3239,
+      "sample_ids": [
+        93671,
+        94819,
+        93295,
+        3528,
+        93067,
+        92931,
+        95020,
+        82697,
+        18217,
+        5412
+      ],
+      "top_words": [
+        "game",
+        "win",
+        "sunday",
+        "season",
+        "league",
+        "games",
+        "points",
+        "football",
+        "team",
+        "saturday"
+      ]
+    },
+    {
+      "cluster": 8,
+      "label": "Free Cross‑Platform Apps",
+      "about": "Free apps and games available for download on Android, iOS, Windows, and web.",
+      "n_articles": 4659,
+      "sample_ids": [
+        78406,
+        2396,
+        78269,
+        17965,
+        13341,
+        18589,
+        77874,
+        13028,
+        13004,
+        22607
+      ],
+      "top_words": [
+        "free",
+        "download",
+        "gizmodo",
+        "windows",
+        "app",
+        "android",
+        "ios",
+        "engadget",
+        "game",
+        "users"
+      ]
+    },
+    {
+      "cluster": 9,
+      "label": "Political Legal News",
+      "about": "Coverage of court cases, presidential actions, and state politics.",
+      "n_articles": 4951,
+      "sample_ids": [
+        45871,
+        31436,
+        55076,
+        32034,
+        53870,
+        76267,
+        41252,
+        36528,
+        43031,
+        11681
+      ],
+      "top_words": [
+        "court",
+        "president",
+        "texas",
+        "says",
+        "trump",
+        "law",
+        "state",
+        "case",
+        "police",
+        "california"
+      ]
+    }
+  ],
+  "labels_note": "Draft labels from Groq (one call per cluster) for manual review. Fix any label in cluster_labels.json, then re-run split.py -- the label column in cluster_data.csv is what training uses."
+}
