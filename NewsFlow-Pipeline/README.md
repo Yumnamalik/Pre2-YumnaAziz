@@ -35,7 +35,7 @@ easier.
 | Step | What was done | Output |
 | --- | --- | --- |
 | 1. Scraping | Reused already-scraped articles (100,087). A fresh scrape (38,508 rows) was also run as documented Step 1 work; it could not stand alone (politics and health nearly empty), so the pipeline uses the old balanced set. | `Scraping/` |
-| 2. Cleaning | Load, drop empty rows, clean HTML and spaces (originals kept), drop content under 200 characters, drop duplicate content and invalid URLs, standardise dates to ISO (unparseable dates flagged, not guessed), flag missing author/time. 52,000 selected, 1,449 duplicate-content rows dropped. | `Processed_Data/` (50,551 rows) |
+| 2. Cleaning | Load, drop empty rows, clean HTML and spaces (originals kept), drop content under 200 characters, drop duplicate content and invalid URLs, standardise dates to ISO (unparseable dates flagged, not guessed), flag missing author/time. 52,000 selected, 1,449 duplicate-content rows dropped. | `Clean_Data/clean_data.csv |
 | 3. Summarization | BART (`sshleifer/distilbart-cnn-12-6`) summary per article. 50,551 / 50,551 done, 0 failed. | `Processed_Data/processed_data.csv` |
 | 4. Save | Cleaned articles + summaries saved as the processed dataset. | `Processed_Data/processed_data.csv` |
 | 5. Feature engineering | Sentence embeddings (`all-MiniLM-L6-v2`, 384-dim) + PCA to 50 dims (variance 0.497). TF-IDF 500 + PCA 50 (variance 0.276) was also computed as a backup comparison. | `Processed_Data/features.npz` (not uploaded, see below) |
