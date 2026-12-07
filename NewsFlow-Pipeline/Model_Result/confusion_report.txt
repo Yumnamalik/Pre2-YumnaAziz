@@ -1,0 +1,27 @@
+Confusion check for: Model_Result\test_predictions.csv
+Rows: 10111
+Overall accuracy: 88.04% (8902/10111 correct)
+
+Per-label recall (true label -> % predicted correctly):
+  Political Legal News: 82.4% correct (990 rows)
+  Mixed News: 82.9% correct (917 rows)
+  Financial Markets Trends: 85.0% correct (1236 rows)
+  AI Business Impact: 86.5% correct (679 rows)
+  Entertainment Media: 86.8% correct (1163 rows)
+  Health & Disease Research: 87.5% correct (1251 rows)
+  Free Cross‑Platform Apps: 88.1% correct (932 rows)
+  Russia-Ukraine Conflict: 88.9% correct (664 rows)
+  Sports News: 94.0% correct (648 rows)
+  Climate & Energy News: 96.0% correct (1631 rows)
+
+Top 10 confused pairs (true -> predicted):
+  Health & Disease Research -> Entertainment Media: 40 rows (3.2% of all 'Health & Disease Research' rows)
+  AI Business Impact -> Free Cross‑Platform Apps: 38 rows (5.6% of all 'AI Business Impact' rows)
+  Free Cross‑Platform Apps -> AI Business Impact: 38 rows (4.1% of all 'Free Cross‑Platform Apps' rows)
+  Financial Markets Trends -> Free Cross‑Platform Apps: 36 rows (2.9% of all 'Financial Markets Trends' rows)
+  Mixed News -> Political Legal News: 35 rows (3.8% of all 'Mixed News' rows)
+  Entertainment Media -> Political Legal News: 33 rows (2.8% of all 'Entertainment Media' rows)
+  Political Legal News -> Russia-Ukraine Conflict: 32 rows (3.2% of all 'Political Legal News' rows)
+  Political Legal News -> Mixed News: 31 rows (3.1% of all 'Political Legal News' rows)
+  Financial Markets Trends -> Political Legal News: 28 rows (2.3% of all 'Financial Markets Trends' rows)
+  Mixed News -> Entertainment Media: 28 rows (3.1% of all 'Mixed News' rows)

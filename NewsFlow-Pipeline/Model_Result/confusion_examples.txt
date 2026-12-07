@@ -1,0 +1,222 @@
+Top confused pairs from: Model_Result\test_predictions.csv
+Test rows: 10111, wrong: 1209
+
+=== Health & Disease Research -> Entertainment Media (40 rows) ===
+
+  1. "Harold and Maude" taught me to not fear dying
+     Summary: "Harold and Maude" taught me that it’s perfectly OK to be fascinated with death, so long as it helps you to appreciate everything that comes before it . "A life lived fully makes d...
+     Confidence: 0.58 | id: 54955
+
+  2. Doomed in Gaza: The breast cancer lottery facing Palestinian women
+     Summary: Spanish directors Beatriz Lecumberri and Ana Alba made the documentary Doomed in Gaza . The film, which was released in late 2022, was screened at the Mediterranean Cinema Week fes...
+     Confidence: 0.65 | id: 33491
+
+  3. Stonehenge’s mysterious Altar Stone had roots in Scotland
+     Summary: Stonehenge’s mysterious Altar Stone had roots in Scotland . An analysis of the stone's minerals rules out a Wales origin, as originally suspected .
+     Confidence: 0.94 | id: 60979
+
+  4. Particle collider experiment recreates the Big Bang's primordial soup — and finds an unexpected twist
+     Summary: Physicists smashed gold nuclei together at nearly the speed of light and found an unexpected pattern in the particles these collisions sprayed out . If confirmed, that pattern coul...
+     Confidence: 0.74 | id: 61166
+
+  5. Before kickoff: Puppy Bowl brings joy and adoption spotlight
+     Summary: The Puppy Bowl features a record-breaking 150 rescue dogs from 72 shelters across the United States, Puerto Rico and the British Virgin Islands . The three-hour event blends the cu...
+     Confidence: 0.71 | id: 55031
+
+=== AI Business Impact -> Free Cross‑Platform Apps (38 rows) ===
+
+  1. Apple Should Look at This Tech to Help Siri Next - CNET
+     Summary: The Keyi Loona Deskmate is the perfect example of where Apple can blend robotics and AI assistants . There was also a small coin-sized disc called the Isaac that might just help th...
+     Confidence: 0.70 | id: 51018
+
+  2. Honey Flow Africa
+     Summary: Buy One Founder Summit ticket, Get a Second for Free . Get your pass and bring someone with you at 50% off . Honey Flow Africa optimizes beekeeping operations by digitizing and bri...
+     Confidence: 0.79 | id: 13576
+
+  3. NASA's Ignition Program: Skipping the Lunar Orbiter and Going Straight for a Moon Base - CNET
+     Summary: The new initiative includes a base on the moon, a nuclear-powered flight to Mars and a replacement for the ISS . At the end of last month, NASA pushed back its moon landing to the ...
+     Confidence: 0.68 | id: 52119
+
+  4. Pure Harvest Smart Farms
+     Summary: Pure Harvest Smart Farms is a tech-enabled agribusiness based in the UAE focused on year-round production of premium fruits & vegetables . Buy One Founder Summit ticket, Get a Seco...
+     Confidence: 0.58 | id: 14118
+
+  5. DJI and Insta360 are in a patent battle over vlogging cameras - Engadget
+     Summary: DJI and Insta360 are in a patent battle over vlogging cameras . DJI claims the Luna Ultra violates two design patents and four utility patents to create the Luna . The company is s...
+     Confidence: 0.94 | id: 17543
+
+=== Free Cross‑Platform Apps -> AI Business Impact (38 rows) ===
+
+  1. Spotify billionaire’s body scan startup has come to America | TechCrunch
+     Summary: Neko Health uses advanced technology to screen for issues in the blood, skin, and metabolism . The company was founded in Sweden and has raised nearly $1 billion . It has a global ...
+     Confidence: 0.62 | id: 14350
+
+  2. Meta brings Pocket, an app that lets you vibe-code and share games, to US users | TechCrunch
+     Summary: Meta brings Pocket, an app that lets you vibe-code and share games, to US users . The app is the latest example of Meta’s push to make AI-creation tools mainstream . CEO Mark Zucke...
+     Confidence: 0.72 | id: 14986
+
+  3. Petra Power looks to modernize energy for data centers and defense vehicles | TechCrunch
+     Summary: Petra Power sells solid oxide fuel cells that convert fuel, like natural gas, into electric power without burning it . The company markets them as a more efficient and environmenta...
+     Confidence: 0.96 | id: 14378
+
+  4. OpenAI Delays Release of Latest Model Over Safety Concerns
+     Summary: OpenAI has cancelled plans to release its latest GPT-6.1 Astra system next month . Research and safety leaders decided not to ship the model after finding it was worse at sticking ...
+     Confidence: 0.98 | id: 16443
+
+  5. Kwangwoon University expands academic ties with 3 universities in Qingdao - The Korea Times
+     Summary: Kwangwoon University expands academic ties with 3 universities in Qingdao, China, during a delegation visit on Oct. 8-9 . Delegates celebrated the 20th anniversary of the two unive...
+     Confidence: 0.90 | id: 49463
+
+=== Financial Markets Trends -> Free Cross‑Platform Apps (36 rows) ===
+
+  1. This rugged laptop runs on sunshine.
+     Summary: The Oukitel RG14-P includes an integrated solar panel that supports 10W charging, which can recharge the battery to 50 percent within approximately six hours . There’s no price, bu...
+     Confidence: 0.99 | id: 24123
+
+  2. This Handheld Vacuum Will Take Care of Those Fast-Food Crumbs and It's $40 Off Right Now - CNET
+     Summary: Fanttik’s handheld vacuum is well-suited for cars and typically costs $130 . With its seven attachments and adjustable nozzle, this is an excellent vacuum for car owners, pet paren...
+     Confidence: 0.95 | id: 51739
+
+  3. Get ready for holiday travel with deals on Samsonite, SwissGear luggage and more
+     Summary: Get ready for holiday travel with deals on Samsonite, SwissGear luggage and more . Find deals on top luggage sets, duffel bags, carry-ons and travel accessories . Find everything f...
+     Confidence: 0.87 | id: 32050
+
+  4. The Dell XPS 13 laptop is available starting today - Engadget
+     Summary: Dell XPS 13 laptop is now available on both virtual and brick-and-mortar store shelves . It retails starting at $599 for students and $699 for other customers . Apple's MacBook Neo...
+     Confidence: 0.98 | id: 17601
+
+  5. AT&T is letting you 'build your own' wireless plan starting at just $15 a month - Engadget
+     Summary: AT&T is letting you ‘build your own’ wireless plan starting at just $15 a month . The base package only comes with 1GB of data, so you’ll need to pay extra for more . The Build-A-P...
+     Confidence: 0.63 | id: 17106
+
+=== Mixed News -> Political Legal News (35 rows) ===
+
+  1. Military helicopter rotor kills woman in northern Peru
+     Summary: Law student Dioselina Zapata was trying to give Cabinet chief Pedro Cateriano a letter explaining how her brother was unjustly jailed in prison for aggravated robbery . The helicop...
+     Confidence: 0.99 | id: 71383
+
+  2. Paris campus steps in after Argentine residence removes dictatorship plaque
+     Summary: Paris campus steps in after Argentine residence removes dictatorship plaque . The Maison de l’Argentine, or Argentina House, removed a similar plaque in February . The campus is a ...
+     Confidence: 0.99 | id: 48148
+
+  3. Ducsu representatives meet Tarique Rahman
+     Summary: Representatives of Dhaka University Central Students' Union (Ducsu) met BNP Acting Chairman Tarique Rahman . Ducsu delegation signed condolence book for Begum Khaleda Zia .
+     Confidence: 0.51 | id: 100472
+
+  4. Commentary: Can California crack its housing nut?
+     Summary: Dan Walters: California has a stubborn and growing shortage of housing . He says the state added just 77,000 houses, apartments and condos in 2018 . But a whopping 23,700 existing ...
+     Confidence: 0.86 | id: 44339
+
+  5. N66bn erosion fund awaits Tinubu’s approval – Ndume
+     Summary: N66bn erosion control fund awaits Tinubu’s approval – Ndume . Former Senate Majority Leader and Senator representing Borno South said the fund is at the final stage of approval . H...
+     Confidence: 0.65 | id: 76696
+
+=== Entertainment Media -> Political Legal News (33 rows) ===
+
+  1. Notorious RBG to spin some tunes
+     Summary: Justice Ruth Bader Ginsburg will be the guest DJ on WFMT's midday radio show focusing on opera and the law . There will be live performances and recordings of operatic scenes that ...
+     Confidence: 0.93 | id: 56584
+
+  2. 4 reasons Andy Burnham’s MPs are feeling more cheerful — and the pitfalls ahead
+     Summary: British PM's party is impressed with his first 100 days but warn hurdles ahead could test that goodwill . Disgruntled Labour MPs warned their new leader must show up, listen to the...
+     Confidence: 0.98 | id: 82544
+
+  3. Keeping a Low Profile With 'First Lady Who?' : Gloria Deukmejian, Perceived as Traditional Wife, Juggles Politics and Family
+     Summary: Gloria Deukmejian, wife of California Gov. George, has been married for 28 years . She has a sense of humor, quick, spontaneous and irreverent humor, says Bob Greene . Greene: She'...
+     Confidence: 0.94 | id: 30951
+
+  4. Is Criticism Dead? Not
+     Summary: Is criticism dead? According to a magazine article, the North American critic is merely an endangered species . Barbara talks to writer and composer Justin Davidson about the force...
+     Confidence: 0.92 | id: 10095
+
+  5. BBC Audio | The Media Show | Gary Lineker: presenter, influencer, campaigner
+     Summary: Gary Lineker: presenter, influencer, campaigner, campaigner . He has over 8 million followers on Twitter and has a TV audience in the millions . But does he worry his social media ...
+     Confidence: 0.69 | id: 5070
+
+=== Political Legal News -> Russia-Ukraine Conflict (32 rows) ===
+
+  1. [EXCLUSIVE] Leaked WhatsApps between ex-EU commissioner Reynders and senior Belgian spy reveal attempts to bury allegations of his possible Russia ties
+     Summary: Leaked WhatsApps between Didier Reynders and senior Belgian spy reveal attempts to bury allegations of his possible Russia ties . They were discussing a staff reshuffle inside Belg...
+     Confidence: 0.99 | id: 34549
+
+  2. Red carpet for Vance, as Orbán hopes voters prefer MAGA to EU
+     Summary: JD Vance bad-mouthed the EU on a pre-election visit to Hungary, overshadowed by president Donald Trump's wild rhetoric on Iran . Vance arrived with his wife Usha to a red-carpet we...
+     Confidence: 1.00 | id: 35961
+
+  3. Brussels closely watching Australia’s pioneering social media ban
+     Summary: Australia's pioneering new social media ban came into effect on Wednesday (10 December) Under-16s there lost access to TikTok and Instagram and other platforms under the country’s ...
+     Confidence: 0.94 | id: 36583
+
+  4. TSA Doesn’t Care That Its Luggage Locks Have Been Hacked
+     Summary: TSA-recognized luggage locks were a much-vaunted solution to a post-9/11 conundrum: how to let people lock their luggage, but let the TSA inspect it without resorting to bolt cutte...
+     Confidence: 0.51 | id: 41644
+
+  5. President Apocalypse
+     Summary: Tom Engelhardt launched TomDispatch as a form of pushback against invasion of Afghanistan 25 years ago . Engelhardt turned over the reins of TomDispatch to John Avlon in June . Tru...
+     Confidence: 0.61 | id: 40940
+
+=== Political Legal News -> Mixed News (31 rows) ===
+
+  1. BBC Audio | The Documentary Podcast | Peace and justice: Sexual violence in the DRC
+     Summary: More than a decade after the UN raised the alarm on the scale of sexual violence in the Democratic Republic of Congo, sexual violence remains a persistent issue . Congolese journal...
+     Confidence: 0.54 | id: 4881
+
+  2. 'Extortion bid, death threat': Actress Urmila Sanawar arrested on complaint by ex-BJP MLA's daughter
+     Summary: Actress Urmila Sanawar claims to be wife of former BJP MLA Suresh Rathore . Rathore's daughter, Deepika Rathore, filed a complaint accusing Sanawar of extortion bid and death threa...
+     Confidence: 0.96 | id: 45262
+
+  3. A hot, fractured birthday weekend: America at 250
+     Summary: The nation's largest planned celebration unfolded less like a unified commemoration and more like a stress test . In Washington, D.C., the centerpiece “Great American State Fair” o...
+     Confidence: 0.77 | id: 53867
+
+  4. Ukrainian woman jailed over Jobseeker's Allowance fraud
+     Summary: Tetiana Stakhiv flew in and out of Ireland to collect social welfare every fortnight for six months . The 51-year-old woman had been receiving treatment for a serious medical condi...
+     Confidence: 0.68 | id: 82201
+
+  5. Weird Weather Watch: WTF?
+     Summary: Southern California experienced downpours, hail, snow, and 40-mph winds . 185,000 homes lost power . Orange County Fire Authority building had roof torn off .
+     Confidence: 0.99 | id: 39364
+
+=== Financial Markets Trends -> Political Legal News (28 rows) ===
+
+  1. The one problem Trump can’t afford
+     Summary: Republicans promised their midterm convention would feature lots of President Donald Trump . But Trump skirted several of the topics that voters care about most, like the cost of h...
+     Confidence: 0.76 | id: 24263
+
+  2. Title Firms Are Sued After FTC Price-Fixing Charges
+     Summary: At least six class-action lawsuits have been filed against First American Title Insurance Co. of Santa Ana . FTC accused six major title insurance companies of using ratings bureau...
+     Confidence: 0.91 | id: 30826
+
+  3. An adequate supply of affordable housing is necessary in California
+     Summary: For NIMBY groups wanting to stop legislation that would address California’s housing supply and affordability crisis, COVID-19 is being used as a justification to preserve the stat...
+     Confidence: 0.96 | id: 45127
+
+  4. Panel seeks provincial quotas in promotions | The Express Tribune
+     Summary: Senate Committee on Devolution on Tuesday instructed the federal government to apply provincial quota on promotions to higher grades . Panel also gave two-week time to handover hal...
+     Confidence: 0.74 | id: 20804
+
+  5. Number of inmates granted early parole rises on prison overcrowding: lawmaker - The Korea Times
+     Summary: Number of inmates granted early parole rises on prison overcrowding: lawmaker . 634 inmates granted parole before serving 60 percent of their sentences in January-August . Justice ...
+     Confidence: 0.94 | id: 49537
+
+=== Mixed News -> Entertainment Media (28 rows) ===
+
+  1. Shahid Kapoor's wife Mira Rajput joins Kareena Kapoor Khan's 'What Women Want' | The Express Tribune
+     Summary: Mira Rajput is a guest on Kareena Kapoor Khan’s popular talk show What Women Want . The appearance has drawn attention because of the Bollywood connection between the two women . M...
+     Confidence: 0.86 | id: 21485
+
+  2. Father, fifth child recovering after Van Zandt County house fire kills mother, 4 children, family says
+     Summary: Father, fifth child recovering after Van Zandt County house fire kills mother, 4 children, family says . Jasmine Henson and her four children were killed after a fire broke out ear...
+     Confidence: 0.90 | id: 26235
+
+  3. The resilience of uchche, bitter melon
+     Summary: Madhushree Ghosh's upcoming book, SAFAR: Finding Home, History, and Culture through Punjabi Food in the American West, is out in June 2026 . Ghosh: "The Dog and I live in The Great...
+     Confidence: 0.85 | id: 54288
+
+  4. BTS to kick off first-ever Peru concerts as Lima rolls out 'BTS Avenue' - The Korea Times
+     Summary: BTS to kick off first-ever Peru concerts as Lima rolls out 'BTS Avenue' and purple-lit landmarks to honor the group's historic visit . The septet will perform at Estadio San Marcos...
+     Confidence: 0.77 | id: 50518
+
+  5. BBC Audio | Living with the Gods | The Protectoresses
+     Summary: Our Lady of Guadalupe is said to be the most visited Roman Catholic pilgrimage site in the world . MacGregor visits a shrine devoted to a woman sometimes perceived as a contemporar...
+     Confidence: 0.96 | id: 1981
