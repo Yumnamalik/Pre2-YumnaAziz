@@ -1,11 +1,9 @@
-true \ predicted,AI Business Impact,Climate & Energy News,Entertainment Media,Financial Markets Trends,Free Cross-Platform Apps,Health & Disease Research,Mixed News,Political Legal News,Russia-Ukraine Conflict,Sports News
-AI Business Impact,581,6,4,29,41,10,2,6,0,0
-Climate & Energy News,2,1568,2,19,0,17,11,5,7,0
-Entertainment Media,14,2,1009,17,23,27,27,23,4,17
-Financial Markets Trends,20,30,9,1066,33,16,8,27,22,5
-Free Cross-Platform Apps,30,1,23,33,821,18,3,1,2,0
-Health & Disease Research,12,18,34,19,16,1099,28,17,4,4
-Mixed News,4,6,37,19,10,19,769,25,19,9
-Political Legal News,12,22,24,23,5,12,38,822,28,4
-Russia-Ukraine Conflict,6,13,2,20,2,4,10,22,583,2
-Sports News,1,0,14,9,2,1,5,7,0,609
+true \ predicted,Climate & Energy News,Entertainment Media,Financial Markets Trends,Health & Disease Research,Political Legal News,Russia-Ukraine Conflict,Sports News,Technology & Apps
+Climate & Energy News,1576,0,15,15,7,16,0,2
+Entertainment Media,8,959,13,51,65,11,15,41
+Financial Markets Trends,24,5,1071,19,25,17,6,69
+Health & Disease Research,14,19,21,1140,20,6,1,30
+Political Legal News,25,18,30,14,849,35,7,12
+Russia-Ukraine Conflict,12,3,21,2,27,592,1,6
+Sports News,0,13,5,2,6,2,616,4
+Technology & Apps,8,28,42,30,18,11,3,1471
