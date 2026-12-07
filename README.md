@@ -48,6 +48,12 @@ has its own README with the method, the results, and how to run it.
   PyCaret 0.823, then lazypredict 0.820, H2O 0.816, AutoGluon
   0.815, FLAML 0.809, TPOT 0.797.
 
+  - **[NewsFlow-Pipeline](NewsFlow-Pipeline) — End-to-End News Article Processing, Clustering and Classification Pipeline**
+
+  End-to-end pipeline on 50,551 cleaned news articles: scraping, cleaning,
+  LLM summaries, feature engineering, clustering into 8 labels, and a
+  fine-tuned RoBERTa classifier — 89.99% test accuracy.
+
 ## Notes
 
 - The PostgreSQL database itself is never uploaded to GitHub. The
