@@ -1,0 +1,27 @@
+# requirements.txt -- NewsFlow Pipeline
+# Install with: pip install -r requirements.txt
+# Python 3.12 or 3.14. Use Python 3.14 for the scikit-learn steps
+# (features, clustering, split).
+
+# Data handling
+pandas
+numpy
+
+# Scraping
+requests
+beautifulsoup4
+lxml
+
+# Text features and clustering
+scikit-learn
+
+# Transformer models (BART summarization, BERT fine-tuning)
+transformers
+torch
+sentence-transformers
+
+# Cluster labeling through the Groq API
+groq
+
+# Progress bars
+tqdm
