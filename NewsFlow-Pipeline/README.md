@@ -5,7 +5,7 @@ feature engineering, clustering, cluster labeling, transformer fine-tuning and
 evaluation. Trainer-assigned project (the trainer's brief for it is called PRD). All counts below are real counts from the
 runs; nothing is rounded up or fabricated.
 
-![Pipeline diagram](prd_pipeline_diagram.png)
+![Pipeline diagram](NewsFlow Pipeline 9 Steps.png)
 
 ## Result at a glance
 
@@ -175,4 +175,4 @@ The layout mirrors the project pipeline, one folder per step:
 `Processed_Data/`, `Preprocessing/`, `Cluster_Data/`, `Train-Test_Data/`,
 `Model_Result/`. Each data folder holds a 100-row sample
 (`*_SAMPLE_100rows.csv`) instead of the full file. The pipeline diagram
-(`prd_pipeline_diagram.png`) is also in this folder.
+(`NewsFlow Pipeline 9 Steps.png`) is also in this folder.
