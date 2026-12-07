@@ -1,0 +1,10 @@
+{
+  "method": "AI transformer summarization (distilbart-cnn-12-6) on Kaggle GPU, one summary per row (resumed from Colab checkpoint)",
+  "model": "sshleifer/distilbart-cnn-12-6",
+  "max_summary_sentences": 5,
+  "total_rows": 50551,
+  "summaries_written": 50551,
+  "failed_empty": 0,
+  "average_summary_words": 52.9,
+  "note": "Summaries are AI-generated per row (pre-trained BART transformer), not extractive. Input per article: title + content (truncated to 1024 tokens)."
+}
