@@ -1,0 +1,20 @@
+{
+  "method": "Merge AI Business Impact + Free Cross-Platform Apps into 'Technology & Apps'; drop Mixed News. Dash characters normalised to plain hyphens.",
+  "rows_before": 50551,
+  "rows_after": 45966,
+  "rows_dropped_mixed_news": 4585,
+  "rows_merged_into_technology_apps": 8055,
+  "labels_after": {
+    "Climate & Energy News": 8155,
+    "Technology & Apps": 8055,
+    "Health & Disease Research": 6253,
+    "Financial Markets Trends": 6177,
+    "Entertainment Media": 5816,
+    "Political Legal News": 4951,
+    "Russia-Ukraine Conflict": 3320,
+    "Sports News": 3239
+  },
+  "number_of_labels_after": 8,
+  "original_file_unchanged": "Cluster_Data/cluster_data.csv",
+  "output_file": "Cluster_Data/cluster_data_v2.csv"
+}

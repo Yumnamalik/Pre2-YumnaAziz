@@ -3,18 +3,16 @@ id,cluster,label
 90422,2,Health & Disease Research
 88311,0,Russia-Ukraine Conflict
 905683,5,Climate & Energy News
-17856,8,Free Cross‑Platform Apps
-26496,3,Mixed News
+17856,8,Technology & Apps
 58341,0,Russia-Ukraine Conflict
 30454,7,Sports News
 900492,5,Climate & Energy News
 80489,7,Sports News
-23766,8,Free Cross‑Platform Apps
+23766,8,Technology & Apps
 40209,9,Political Legal News
 47757,6,Financial Markets Trends
-13472,4,AI Business Impact
+13472,4,Technology & Apps
 47887,9,Political Legal News
-49955,3,Mixed News
 39087,6,Financial Markets Trends
 86915,0,Russia-Ukraine Conflict
 90714,2,Health & Disease Research
@@ -23,18 +21,15 @@ id,cluster,label
 48227,9,Political Legal News
 901683,5,Climate & Energy News
 25461,6,Financial Markets Trends
-19199,8,Free Cross‑Platform Apps
-52459,3,Mixed News
-97858,3,Mixed News
+19199,8,Technology & Apps
 905460,5,Climate & Energy News
 85990,9,Political Legal News
 903803,5,Climate & Energy News
 903678,5,Climate & Energy News
-77815,8,Free Cross‑Platform Apps
+77815,8,Technology & Apps
 901498,5,Climate & Energy News
 53841,1,Entertainment Media
 41487,9,Political Legal News
-46703,3,Mixed News
 902191,5,Climate & Energy News
 59222,2,Health & Disease Research
 55522,9,Political Legal News
@@ -43,48 +38,41 @@ id,cluster,label
 56258,9,Political Legal News
 906431,5,Climate & Energy News
 14266,6,Financial Markets Trends
-32630,4,AI Business Impact
+32630,4,Technology & Apps
 60701,2,Health & Disease Research
 82855,6,Financial Markets Trends
 38918,6,Financial Markets Trends
-12165,4,AI Business Impact
+12165,4,Technology & Apps
 88736,6,Financial Markets Trends
-16900,8,Free Cross‑Platform Apps
+16900,8,Technology & Apps
 901042,5,Climate & Energy News
-49079,4,AI Business Impact
+49079,4,Technology & Apps
 4652,1,Entertainment Media
 31614,1,Entertainment Media
-96971,3,Mixed News
-81579,3,Mixed News
 906805,5,Climate & Energy News
 8077,9,Political Legal News
-18963,8,Free Cross‑Platform Apps
+18963,8,Technology & Apps
 901880,5,Climate & Energy News
 11536,5,Climate & Energy News
 29979,1,Entertainment Media
 86251,0,Russia-Ukraine Conflict
-13148,8,Free Cross‑Platform Apps
+13148,8,Technology & Apps
 23609,6,Financial Markets Trends
-49900,4,AI Business Impact
-18738,8,Free Cross‑Platform Apps
+49900,4,Technology & Apps
+18738,8,Technology & Apps
 901860,5,Climate & Energy News
 902947,5,Climate & Energy News
 79338,7,Sports News
 90018,1,Entertainment Media
-71205,3,Mixed News
-50832,8,Free Cross‑Platform Apps
+50832,8,Technology & Apps
 88713,1,Entertainment Media
 93333,2,Health & Disease Research
 906851,5,Climate & Energy News
 907003,5,Climate & Energy News
 93900,7,Sports News
 88278,6,Financial Markets Trends
-21647,3,Mixed News
-96644,3,Mixed News
-60828,3,Mixed News
-15997,4,AI Business Impact
-48995,3,Mixed News
-38821,4,AI Business Impact
+15997,4,Technology & Apps
+38821,4,Technology & Apps
 51656,7,Sports News
 19085,2,Health & Disease Research
 900348,5,Climate & Energy News
@@ -94,8 +82,20 @@ id,cluster,label
 44538,9,Political Legal News
 904750,6,Financial Markets Trends
 1188,1,Entertainment Media
-27225,3,Mixed News
 900572,5,Climate & Energy News
-50994,4,AI Business Impact
+50994,4,Technology & Apps
 18980,2,Health & Disease Research
-89707,8,Free Cross‑Platform Apps
+89707,8,Technology & Apps
+89805,2,Health & Disease Research
+20915,7,Sports News
+87529,0,Russia-Ukraine Conflict
+16116,4,Technology & Apps
+47937,6,Financial Markets Trends
+80076,2,Health & Disease Research
+81046,1,Entertainment Media
+53382,1,Entertainment Media
+16146,6,Financial Markets Trends
+900515,5,Climate & Energy News
+902298,5,Climate & Energy News
+25831,6,Financial Markets Trends
+93206,7,Sports News
