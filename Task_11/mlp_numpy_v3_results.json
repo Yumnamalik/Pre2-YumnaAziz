@@ -1,0 +1,164 @@
+{
+  "model": "from-scratch NumPy MLP",
+  "version": "v3 (Adam optimizer + learning-rate decay + best-epoch checkpoint)",
+  "architecture": [
+    2000,
+    128,
+    64,
+    5
+  ],
+  "optimizer": "adam",
+  "epochs": 20,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "lr_decay_step": 5,
+  "lr_decay_factor": 0.5,
+  "best_epoch": 2,
+  "best_test_accuracy": 0.8103,
+  "train_rows": 80068,
+  "test_rows": 20017,
+  "test_accuracy": 0.8103,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.6189,
+      "train_accuracy": 0.8181,
+      "test_accuracy": 0.8084,
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 2,
+      "loss": 0.5219,
+      "train_accuracy": 0.831,
+      "test_accuracy": 0.8103,
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 3,
+      "loss": 0.4788,
+      "train_accuracy": 0.8468,
+      "test_accuracy": 0.8074,
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 4,
+      "loss": 0.432,
+      "train_accuracy": 0.8735,
+      "test_accuracy": 0.8042,
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 5,
+      "loss": 0.3777,
+      "train_accuracy": 0.8997,
+      "test_accuracy": 0.7948,
+      "learning_rate": 0.001
+    },
+    {
+      "epoch": 6,
+      "loss": 0.2909,
+      "train_accuracy": 0.9257,
+      "test_accuracy": 0.7966,
+      "learning_rate": 0.0005
+    },
+    {
+      "epoch": 7,
+      "loss": 0.243,
+      "train_accuracy": 0.9422,
+      "test_accuracy": 0.7921,
+      "learning_rate": 0.0005
+    },
+    {
+      "epoch": 8,
+      "loss": 0.2007,
+      "train_accuracy": 0.9564,
+      "test_accuracy": 0.7912,
+      "learning_rate": 0.0005
+    },
+    {
+      "epoch": 9,
+      "loss": 0.1631,
+      "train_accuracy": 0.9623,
+      "test_accuracy": 0.779,
+      "learning_rate": 0.0005
+    },
+    {
+      "epoch": 10,
+      "loss": 0.1329,
+      "train_accuracy": 0.9723,
+      "test_accuracy": 0.7797,
+      "learning_rate": 0.0005
+    },
+    {
+      "epoch": 11,
+      "loss": 0.0968,
+      "train_accuracy": 0.9788,
+      "test_accuracy": 0.7782,
+      "learning_rate": 0.00025
+    },
+    {
+      "epoch": 12,
+      "loss": 0.0837,
+      "train_accuracy": 0.9805,
+      "test_accuracy": 0.7797,
+      "learning_rate": 0.00025
+    },
+    {
+      "epoch": 13,
+      "loss": 0.0737,
+      "train_accuracy": 0.9812,
+      "test_accuracy": 0.7794,
+      "learning_rate": 0.00025
+    },
+    {
+      "epoch": 14,
+      "loss": 0.066,
+      "train_accuracy": 0.9844,
+      "test_accuracy": 0.7764,
+      "learning_rate": 0.00025
+    },
+    {
+      "epoch": 15,
+      "loss": 0.0599,
+      "train_accuracy": 0.9868,
+      "test_accuracy": 0.7772,
+      "learning_rate": 0.00025
+    },
+    {
+      "epoch": 16,
+      "loss": 0.0487,
+      "train_accuracy": 0.9878,
+      "test_accuracy": 0.7818,
+      "learning_rate": 0.00013
+    },
+    {
+      "epoch": 17,
+      "loss": 0.0453,
+      "train_accuracy": 0.989,
+      "test_accuracy": 0.7788,
+      "learning_rate": 0.00013
+    },
+    {
+      "epoch": 18,
+      "loss": 0.0425,
+      "train_accuracy": 0.989,
+      "test_accuracy": 0.7794,
+      "learning_rate": 0.00013
+    },
+    {
+      "epoch": 19,
+      "loss": 0.0401,
+      "train_accuracy": 0.9901,
+      "test_accuracy": 0.7753,
+      "learning_rate": 0.00013
+    },
+    {
+      "epoch": 20,
+      "loss": 0.0379,
+      "train_accuracy": 0.9907,
+      "test_accuracy": 0.7802,
+      "learning_rate": 0.00013
+    }
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\nMarket/Stock      0.711     0.567     0.631      1919\n  Technology      0.798     0.783     0.791      3633\n      energy      0.704     0.411     0.519       613\n      health      0.812     0.552     0.658      2392\n    politics      0.828     0.935     0.878     11460\n\n    accuracy                          0.810     20017\n   macro avg      0.771     0.650     0.695     20017\nweighted avg      0.806     0.810     0.801     20017\n"
+}
