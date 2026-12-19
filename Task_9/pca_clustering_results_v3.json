@@ -1,0 +1,136 @@
+{
+  "rows_used": 5000,
+  "tfidf_features": 500,
+  "pca_components_fitted": 100,
+  "pca_components_kept": 24,
+  "pca_rule": "knee of the cumulative curve (80% not reached within 100 components)",
+  "cumulative_variance_kept": 0.335396964607321,
+  "cumulative_variance_table": {
+    "2": 0.08520401077618878,
+    "5": 0.1518218781163356,
+    "10": 0.2291305780736917,
+    "20": 0.31244206463653706,
+    "30": 0.36346632705331267,
+    "50": 0.4354089640805427,
+    "100": 0.5568651400507326
+  },
+  "k_table": [
+    {
+      "k": 2,
+      "inertia": 1317.5800809380867,
+      "silhouette": 0.33471507042583615
+    },
+    {
+      "k": 3,
+      "inertia": 1208.049845640223,
+      "silhouette": 0.36719635477724744
+    },
+    {
+      "k": 4,
+      "inertia": 1111.0465112280494,
+      "silhouette": 0.377564573195698
+    },
+    {
+      "k": 5,
+      "inertia": 1007.6799740802154,
+      "silhouette": 0.4060944513447651
+    },
+    {
+      "k": 6,
+      "inertia": 930.9324653157818,
+      "silhouette": 0.19865764783663603
+    },
+    {
+      "k": 7,
+      "inertia": 876.6482082574106,
+      "silhouette": 0.19814021193678164
+    },
+    {
+      "k": 8,
+      "inertia": 783.8086658728016,
+      "silhouette": 0.21367969745405216
+    },
+    {
+      "k": 9,
+      "inertia": 712.105510773401,
+      "silhouette": 0.23078461815550072
+    },
+    {
+      "k": 10,
+      "inertia": 662.944596718999,
+      "silhouette": 0.23254682861955717
+    }
+  ],
+  "clusters_chosen": 5,
+  "cluster_sizes": [
+    155,
+    4056,
+    134,
+    364,
+    291
+  ],
+  "top_terms_per_cluster": {
+    "0": [
+      "npr",
+      "offer",
+      "does",
+      "coverage",
+      "money",
+      "makes",
+      "music",
+      "new",
+      "book",
+      "film"
+    ],
+    "1": [
+      "said",
+      "new",
+      "2026",
+      "like",
+      "people",
+      "year",
+      "time",
+      "just",
+      "news",
+      "years"
+    ],
+    "2": [
+      "di",
+      "il",
+      "che",
+      "la",
+      "le",
+      "del",
+      "si",
+      "ha",
+      "una",
+      "post"
+    ],
+    "3": [
+      "em",
+      "da",
+      "os",
+      "que",
+      "na",
+      "das",
+      "para",
+      "der",
+      "dos",
+      "und"
+    ],
+    "4": [
+      "en",
+      "la",
+      "el",
+      "que",
+      "del",
+      "los",
+      "las",
+      "por",
+      "se",
+      "una"
+    ]
+  },
+  "adjusted_rand_index": -0.058023630266464316,
+  "normalised_mutual_information": 0.025457477941868957
+}

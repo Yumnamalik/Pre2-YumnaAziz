@@ -1,0 +1,116 @@
+{
+  "rows_used": 4188,
+  "language_filter": {
+    "enabled": true,
+    "rows_before": 5000,
+    "rows_after": 4188,
+    "dropped_by_language": {
+      "de": 101,
+      "es": 333,
+      "sv": 24,
+      "pt": 165,
+      "it": 141,
+      "bn": 12,
+      "te": 18,
+      "fr": 10,
+      "ru": 5,
+      "tl": 1,
+      "sl": 1,
+      "et": 1
+    }
+  },
+  "tfidf_features": 500,
+  "pca_components_fitted": 100,
+  "pca_components_kept": 27,
+  "pca_rule": "knee of the cumulative curve (80% not reached within 100 components)",
+  "cumulative_variance_kept": 0.2861408959814828,
+  "cumulative_variance_table": {
+    "2": 0.05522767177039578,
+    "5": 0.11033159270795975,
+    "10": 0.17215678344056073,
+    "20": 0.2489935193039073,
+    "30": 0.3003346009114405,
+    "50": 0.377523039535537,
+    "100": 0.509866921343978
+  },
+  "k_table": [
+    {
+      "k": 2,
+      "inertia": 974.5525645796783,
+      "silhouette": 0.3423623015905352
+    },
+    {
+      "k": 3,
+      "inertia": 910.6805425404275,
+      "silhouette": 0.0947752372791349
+    },
+    {
+      "k": 4,
+      "inertia": 859.9073278599313,
+      "silhouette": 0.10250462879394921
+    },
+    {
+      "k": 5,
+      "inertia": 792.9714697171349,
+      "silhouette": 0.11839087539349002
+    },
+    {
+      "k": 6,
+      "inertia": 744.3208368284464,
+      "silhouette": 0.11935859290431053
+    },
+    {
+      "k": 7,
+      "inertia": 708.6593641595997,
+      "silhouette": 0.13759499462258687
+    },
+    {
+      "k": 8,
+      "inertia": 672.9956307525417,
+      "silhouette": 0.14592403447404523
+    },
+    {
+      "k": 9,
+      "inertia": 642.0876082089538,
+      "silhouette": 0.15779962331848982
+    },
+    {
+      "k": 10,
+      "inertia": 617.9791465538802,
+      "silhouette": 0.15747991150743496
+    }
+  ],
+  "clusters_chosen": 2,
+  "cluster_sizes": [
+    4033,
+    155
+  ],
+  "top_terms_per_cluster": {
+    "0": [
+      "said",
+      "new",
+      "people",
+      "time",
+      "year",
+      "like",
+      "2026",
+      "news",
+      "years",
+      "just"
+    ],
+    "1": [
+      "npr",
+      "offer",
+      "does",
+      "coverage",
+      "money",
+      "makes",
+      "new",
+      "book",
+      "music",
+      "reports"
+    ]
+  },
+  "adjusted_rand_index": -0.030862710615905342,
+  "normalised_mutual_information": 0.020720862849398006
+}

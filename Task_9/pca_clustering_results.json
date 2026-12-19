@@ -1,0 +1,201 @@
+{
+  "rows_used": 5000,
+  "tfidf_features": 500,
+  "pca_components_fitted": 100,
+  "pca_components_kept": 34,
+  "pca_rule": "knee of the cumulative curve (80% not reached within 100 components)",
+  "cumulative_variance_kept": 0.2619037812921458,
+  "cumulative_variance_table": {
+    "2": 0.052212982306379746,
+    "5": 0.08572465593860776,
+    "10": 0.12796976795028808,
+    "20": 0.19291561908710278,
+    "30": 0.24387738693297628,
+    "50": 0.32608686750414945,
+    "100": 0.47330543300343997
+  },
+  "k_table": [
+    {
+      "k": 2,
+      "inertia": 1045.339373078869,
+      "silhouette": 0.08998581360505287
+    },
+    {
+      "k": 3,
+      "inertia": 999.1995742336208,
+      "silhouette": 0.06470367258392448
+    },
+    {
+      "k": 4,
+      "inertia": 959.1814658050678,
+      "silhouette": 0.07116546953957288
+    },
+    {
+      "k": 5,
+      "inertia": 921.6719106608787,
+      "silhouette": 0.07698962938380549
+    },
+    {
+      "k": 6,
+      "inertia": 894.426385904392,
+      "silhouette": 0.08812450673241544
+    },
+    {
+      "k": 7,
+      "inertia": 871.0097963590669,
+      "silhouette": 0.08424884503796862
+    },
+    {
+      "k": 8,
+      "inertia": 842.4389947138402,
+      "silhouette": 0.08967383563546061
+    },
+    {
+      "k": 9,
+      "inertia": 819.2048830609693,
+      "silhouette": 0.10081541827863548
+    },
+    {
+      "k": 10,
+      "inertia": 792.2380159086186,
+      "silhouette": 0.10106175501331341
+    }
+  ],
+  "clusters_chosen": 10,
+  "cluster_sizes": [
+    284,
+    386,
+    74,
+    94,
+    341,
+    746,
+    371,
+    80,
+    851,
+    1773
+  ],
+  "top_terms_per_cluster": {
+    "0": [
+      "world",
+      "city",
+      "cities",
+      "new",
+      "travel",
+      "known",
+      "island",
+      "global",
+      "life",
+      "food"
+    ],
+    "1": [
+      "art",
+      "film",
+      "new",
+      "bbc",
+      "prize",
+      "john",
+      "book",
+      "novel",
+      "david",
+      "richard"
+    ],
+    "2": [
+      "rams",
+      "derby",
+      "county",
+      "sportscene",
+      "reaction",
+      "sportscene reaction",
+      "ahead",
+      "paul",
+      "bbc",
+      "point"
+    ],
+    "3": [
+      "greg",
+      "james",
+      "radio",
+      "day",
+      "bbc",
+      "external",
+      "audio",
+      "bbc audio",
+      "bbc rights",
+      "reserved bbc"
+    ],
+    "4": [
+      "cup",
+      "football",
+      "league",
+      "bbc",
+      "match",
+      "world cup",
+      "england",
+      "external",
+      "wales",
+      "win"
+    ],
+    "5": [
+      "bbc",
+      "external",
+      "audio",
+      "rights",
+      "content",
+      "bbc audio",
+      "rights reserved",
+      "reserved",
+      "copyright",
+      "linking"
+    ],
+    "6": [
+      "said",
+      "says",
+      "people",
+      "government",
+      "year",
+      "uk",
+      "told",
+      "time",
+      "years",
+      "minister"
+    ],
+    "7": [
+      "woman hour",
+      "hour",
+      "weekend woman",
+      "woman",
+      "women",
+      "weekend",
+      "female",
+      "children",
+      "author",
+      "sarah"
+    ],
+    "8": [
+      "bbc",
+      "external",
+      "people",
+      "world",
+      "africa",
+      "covid",
+      "climate",
+      "change",
+      "new",
+      "rights"
+    ],
+    "9": [
+      "bbc",
+      "external",
+      "audio",
+      "read",
+      "rights",
+      "bbc audio",
+      "content",
+      "responsible",
+      "bbc rights",
+      "rights reserved"
+    ]
+  },
+  "adjusted_rand_index": -0.0023643970087145324,
+  "normalised_mutual_information": 0.04428829431907803
+}
