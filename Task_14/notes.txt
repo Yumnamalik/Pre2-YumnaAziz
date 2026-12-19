@@ -1,0 +1,8 @@
+Hello! I'm ChatGPT, a large language model trained by OpenAI. I can assist with a variety of tasks.
+
+My available tools:
+- Web search (Tavily Search)
+- Students database query
+- File tools: read_file, write_file, edit_file, list_directory
+- Firecrawl scraping
+Scraping test done with Firecrawl MCP.
